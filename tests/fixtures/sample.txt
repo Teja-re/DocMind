@@ -1,0 +1,5 @@
+DocMind Technical Overview.
+
+DocMind ingests uploaded documents asynchronously, splits them into overlapping chunks, and stores 384-dimensional embeddings in PostgreSQL using pgvector for fast cosine search.
+
+Key risks include supply chain delays and currency exposure across international markets.

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360">
+  <defs>
+    <style>
+      .box { fill: #f8fafc; stroke: #334155; stroke-width: 2; rx: 8; }
+      .accent { fill: #eff6ff; stroke: #2563eb; stroke-width: 2; rx: 8; }
+      .title { font: 600 15px system-ui, -apple-system, sans-serif; fill: #0f172a; }
+      .sub { font: 400 12px system-ui, -apple-system, sans-serif; fill: #475569; }
+      .line { stroke: #475569; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+      .label { font: 500 11px system-ui, -apple-system, sans-serif; fill: #334155; }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#475569" />
+    </marker>
+  </defs>
+
+  <rect x="24" y="130" width="140" height="80" class="box" />
+  <text x="94" y="165" text-anchor="middle" class="title">Client</text>
+  <text x="94" y="185" text-anchor="middle" class="sub">HTTP / WebSocket</text>
+
+  <rect x="250" y="60" width="210" height="100" class="accent" />
+  <text x="355" y="95" text-anchor="middle" class="title">FastAPI (api)</text>
+  <text x="355" y="116" text-anchor="middle" class="sub">Auth, Upload, RAG Ask, WS</text>
+  <text x="355" y="134" text-anchor="middle" class="sub">Rate Limits, Caching, Metrics</text>
+
+  <rect x="250" y="210" width="210" height="100" class="accent" />
+  <text x="355" y="245" text-anchor="middle" class="title">Celery Worker</text>
+  <text x="355" y="266" text-anchor="middle" class="sub">Extract, Clean, Chunk, Embed</text>
+  <text x="355" y="284" text-anchor="middle" class="sub">Map-Reduce Summarization</text>
+
+  <rect x="590" y="30" width="270" height="72" class="box" />
+  <text x="725" y="60" text-anchor="middle" class="title">PostgreSQL 16 + pgvector</text>
+  <text x="725" y="80" text-anchor="middle" class="sub">Users, Docs, HNSW Chunks, Chat</text>
+
+  <rect x="590" y="125" width="270" height="65" class="box" />
+  <text x="725" y="153" text-anchor="middle" class="title">Redis 7</text>
+  <text x="725" y="172" text-anchor="middle" class="sub">Answer Cache, Rate Limit, Broker</text>
+
+  <rect x="590" y="213" width="270" height="55" class="box" />
+  <text x="725" y="238" text-anchor="middle" class="title">Storage (Local / S3)</text>
+  <text x="725" y="255" text-anchor="middle" class="sub">PDF, DOCX, TXT, MD Blobs</text>
+
+  <rect x="590" y="288" width="270" height="55" class="box" />
+  <text x="725" y="313" text-anchor="middle" class="title">Anthropic Claude + Embeddings</text>
+  <text x="725" y="330" text-anchor="middle" class="sub">all-MiniLM-L6-v2 &amp; Streaming LLM</text>
+
+  <path d="M 164 170 L 248 112" class="line" />
+  <text x="195" y="128" class="label">REST / WS</text>
+
+  <path d="M 355 160 L 355 208" class="line" />
+  <text x="364" y="188" class="label">Enqueue</text>
+
+  <path d="M 460 95 L 588 66" class="line" />
+  <path d="M 460 118 L 588 152" class="line" />
+  <path d="M 460 138 L 588 232" class="line" />
+  <path d="M 460 148 L 588 308" class="line" />
+
+  <path d="M 460 235 L 588 84" class="line" />
+  <path d="M 460 250 L 588 172" class="line" />
+  <path d="M 460 268 L 588 245" class="line" />
+  <path d="M 460 288 L 588 322" class="line" />
+</svg>
